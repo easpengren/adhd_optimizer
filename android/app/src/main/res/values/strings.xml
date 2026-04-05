@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gǎishàn</string>
+    <!-- Web OAuth client ID (Cloud Console: Web application). See GEMINI_VOICE_PHRASES.md. -->
+    <string name="default_web_client_id">953482124719-8nib2506ll583vtlurvjs4oaq2kqvnm7.apps.googleusercontent.com</string>
+</resources>

@@ -1,0 +1,3 @@
+- Use Material 3 and the shared dark theme in lib/theme/app_theme.dart.
+- Route all Google Tasks API calls through GoogleTasksRepository in lib/google_tasks_repository.dart.
+- Prefer small, focused widgets; avoid dense lists on the Now tab.
